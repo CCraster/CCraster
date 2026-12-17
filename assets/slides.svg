@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="400" viewBox="0 0 520 400">
+<title>Code Slides · VS CODE</title>
+<defs>
+<clipPath id="bounds"><rect width="520" height="400" rx="26"/></clipPath>
+<radialGradient id="light" cx="60%" cy="19%" r="80%"><stop stop-color="#395cbf"/><stop offset="1" stop-color="#0c1437"/></radialGradient>
+<linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset=".25" stop-color="#0c1437" stop-opacity="0"/><stop offset=".51" stop-color="#0c1437" stop-opacity=".26"/><stop offset=".70" stop-color="#0c1437" stop-opacity=".91"/><stop offset="1" stop-color="#0c1437" /></linearGradient>
+<style>text{font-family:Arial,'Liberation Sans','PingFang SC','Microsoft Yahei',sans-serif}.mini{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:2px;font-weight:600;font-size:23px}@media (max-width:145px){.mini{font-size:28px;letter-spacing:1px}}</style>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="520" height="400" fill="url(#light)"/>
+
+<g transform="translate(70 28) rotate(-7 190 122)">
+<rect x="34" y="46" width="368" height="221" rx="16" fill="#5f82ff" stroke="#abc4ff" stroke-width="2"/>
+<rect x="17" y="23" width="368" height="221" rx="16" fill="#3445a7" stroke="#abc4ff" stroke-width="2"/>
+<rect width="368" height="221" rx="16" fill="#101936" stroke="#9dbbff" stroke-width="3"/>
+<path d="M0 42H368" stroke="#405073" stroke-width="2"/>
+<circle cx="24" cy="22" r="6" fill="#ff868d"/><circle cx="44" cy="22" r="6" fill="#ffc477"/><circle cx="64" cy="22" r="6" fill="#5decab"/>
+<g transform="translate(28 68)" fill="none" stroke-width="12" stroke-linecap="round">
+<path d="M0 0H44 M22 62H70 M0 122H27" stroke="#ce9cff"/><path d="M68 0H139M22 32H55 M88 62H166M85 92H150" stroke="#75caff"/>
+<path d="M75 32H180 M46 92H62" stroke="#61efb8"/><path d="M161 0H194M168 92H178" stroke="#edb477"/></g>
+<rect x="236" y="88" width="94" height="88" fill="#345fcd" rx="14"/><rect x="236" y="81" width="94" height="86" fill="#87d5ff" rx="14"/>
+<path d="M265 124H302M287 107L304 124 287 141" stroke="#183471" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect width="520" height="400" fill="url(#wash)"/>
+<g transform="translate(458 58)"><circle r="34" fill="#080a19" fill-opacity=".8" stroke="#ffffff" stroke-opacity=".27" stroke-width="2"/><path d="M-11 11 11-11 M-9-11H11V9" stroke="white" stroke-width="4.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<rect x="32" y="276" width="14" height="14" fill="#9fcdff"/>
+<text class="mini" x="60" y="292" fill="#9fcdff">VS CODE</text>
+<text x="29" y="363" font-weight="bold" font-size="64"  letter-spacing="-2" fill="#fff">Code Slides</text>
+</g></svg>

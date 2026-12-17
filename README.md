@@ -1,37 +1,35 @@
 [![Craster. To be a salted fish.](assets/craster.svg)](https://craster.top/)
 
-## 本来想当条咸鱼，结果给工牌写了套固件。
+**本想当条咸鱼，却给工牌写了套固件。**
 
-我是 Craster，喜欢给生活改几个默认值。
+AI 干完活，工牌响一声。等我点头，换个调。下班后，它就是我的随身电台。
 
-### 硬件与工具
+## 造物间
 
-**[口袋伙伴](https://github.com/CCraster/folotoy-ai-passport)** · FoloToy AI Passport 固件和 Mac 伴侣
+<p align="center">
+  <a href="https://github.com/CCraster/folotoy-ai-passport"><img src="assets/passport.svg" width="32%" alt="口袋伙伴 · FoloToy AI Passport 固件与 Mac 伴侣"></a>
+  <a href="https://github.com/CCraster/code-slides"><img src="assets/slides.svg" width="32%" alt="Code Slides · 在 VS Code 里把代码片段排成演示文稿"></a>
+  <a href="https://craster.top/"><img src="assets/home.svg" width="32%" alt="Craster.top · 个人主页，连点三下标志叫出像素猫"></a>
+</p>
 
-我给工牌做了两种提示音，一听就知道 AI 是干完了，还是在等我点头。平时拿它听电台。
+[听电台](https://craster.top/#workshop) · [玩电视遥控器](https://craster.top/#xtv) · [主页源码](https://github.com/CCraster/awesome-craster)
 
-**[Code Slides](https://github.com/CCraster/code-slides)** · VS Code 扩展
+## 游戏厅
 
-讲代码时，我想留在编辑器里。选几段代码，按讲解顺序排好，就能直接翻页演示。
+<p align="center">
+  <a href="https://overcontrol.craster.top/"><img src="assets/overcontrol.svg" width="32%" alt="玩 OVERCONTROL · 单指选门，夺回城市控制权"></a>
+  <a href="https://irogue.craster.top/"><img src="assets/irogue.svg" width="32%" alt="玩 iRogue · 在机房里用卡牌对付缓存雪崩"></a>
+  <a href="https://tuibiji.craster.top/"><img src="assets/coin.svg" width="32%" alt="玩推币机 · 看准摆头节奏，推倒金币塔"></a>
+</p>
 
-**[Awesome Craster](https://github.com/CCraster/awesome-craster)** · 个人主页、造物间与游戏厅（[在线访问](https://craster.top/)）
+点封面直接玩，或[去游戏厅逛逛 →](https://craster.top/games/)
 
-零第三方依赖的原生前端个人站：带 3D 工牌拆解、合成城市电台、交互式电视轻桌面，连点页头三次还能唤出一只像素猫。
+<details>
+<summary>玩法和源码</summary>
 
-### 游戏厅
+- **[OVERCONTROL](https://github.com/CCraster/overcontrol)** · 一只手就能带队闯关。选对门，把城市控制权从 AI 手里抢回来。
+- **[iRogue](https://github.com/CCraster/irogue)** · 想在机房打牌？这次的对手叫「缓存雪崩」。
+- **[推币机](https://github.com/CCraster/coin-pusher)** · 看准摆头的节奏投一枚币，试试能不能推倒整座塔。
 
-**[OVERCONTROL](https://github.com/CCraster/overcontrol)** · 美漫工业风单指选门肉鸽（[开始游戏](https://overcontrol.craster.top/)）
 
-城市调度 AI 注销了我的手工操作权限。单指滑动带队闯过三幕九关，选门升级，把控制权抢回来。
-
-**[iRogue](https://github.com/CCraster/irogue)** · 赛博机房肉鸽卡牌（[开始游戏](https://irogue.craster.top/)）
-
-机房告急，算力有限。一边打牌一边翻看 146 条后端架构与排障词条，和死锁监牢、缓存雪崩正面交手。
-
-**[推币机](https://github.com/CCraster/coin-pusher)** · 浏览器实时 3D 物理推币机（[开始游戏](https://tuibiji.craster.top/)）
-
-PhysX WASM 驱动的 456 枚实模金币。看准摆头节奏投币、推倒币塔，等专列转满六站送来大奖。
-
----
-
-[逛逛我的主页](https://craster.top/)　·　[看看我给客厅做的电视桌面](https://craster.top/#xtv)　·　[去游戏厅玩一局](https://craster.top/games/)
+</details>
